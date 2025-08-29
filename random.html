@@ -1,0 +1,76 @@
+<html>
+<head>
+<title> الزر العجيب</title>
+<style>
+body{ background-color:"#222";
+color:"white";
+font-family:Arial, sans-serif;
+text-align:center;
+margin-top:50px;
+}
+button{
+background-color:red;
+color:white;
+font-size:30px;
+padding:20px 40 pxx
+}
+#result{
+margin-top:30px;
+font-size:24px
+color: yellow;
+}
+#funImage{
+hight:auto;
+width:200px;
+margin-top:20px;
+}
+</style>
+</head>
+<body>
+<h1>⚠لا تضغظ هنا⚠️</h1>
+button onclick="showRandom"<لا تضغط هنا ></button>
+<div id="result"</div>
+<img id="funImage" src="" alt=" THARA ARE SOME ERROR⚠️"></img>
+<audio id="funSound"</audio>
+<script>
+const massage=[
+  "😂 قلت لك لا تضغط!",
+      "🚨 تم تفعيل زر تدمير الكوكب!",
+      "🙈 الآن انت مسؤول عن الفوضى",
+      "🍕 تم طلب بيتزا باسمك",
+      "🛸 كائنات فضائية قادمة إليك",
+      "💩 أوبس... طلعت غلطة!",
+      "🎉 مبروك! ربحت لا شيء"
+ ];
+const images=[
+"https://i.imgur.com/1J0X0yO.png",
+      "https://i.imgur.com/3QZ8d6u.png",
+      "https://i.imgur.com/2Q9FhVG.png",
+      "https://i.imgur.com/8F2yXyP.png"
+];
+  const sounds = [
+      "https://www.soundjay.com/button/beep-07.wav",
+      "https://www.soundjay.com/button/beep-10.wav",
+      "https://www.soundjay.com/button/sounds/button-16.mp3"
+    ];
+
+    function showRandom() {
+      // رسالة عشوائية
+      const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+      document.getElementById("result").innerText = randomMessage;
+
+      // صورة عشوائية
+      const randomImage = images[Math.floor(Math.random() * images.length)];
+      document.getElementById("funImage").src = randomImage;
+
+      // صوت عشوائي
+      const randomSound = sounds[Math.floor(Math.random() * sounds.length)];
+      const audio = document.getElementById("funSound");
+      audio.src = randomSound;
+      audio.play();
+    }
+  </script>
+</body>
+</html>
+
+
